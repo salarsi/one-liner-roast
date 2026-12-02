@@ -6,8 +6,8 @@ import { join } from 'node:path';
 const OUT = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 const LINE =
-  "Every pitch's moat turns out to be a landing page, a waitlist, and a founder saying " +
-  '"we\'re pre-revenue" like it\'s a personality.';
+  '"Pre-revenue" is the sound a startup makes when it runs out of ideas ' +
+  'before it runs out of runway.';
 
 mkdirSync(OUT, { recursive: true });
 writeFileSync(join(OUT, 'entry.txt'), LINE);
